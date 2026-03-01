@@ -2,8 +2,6 @@
 
 #### Video Demo: <https://youtu.be/QBD7y7h52cU?si=07kSALCAotHHdE6C>
 
-# Normalize Strava
-
 Python tool that calculates key cycling metrics and updates the description of your latest Strava activity.
 
 ## Metrics
