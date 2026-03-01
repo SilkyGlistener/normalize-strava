@@ -1,3 +1,5 @@
 refresh_token.txt
 .env
+*.fit
+*.msix
 __pycache__/
